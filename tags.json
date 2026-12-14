@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "gatez",
+  "kind": "effect",
+  "style": "reverb",
+  "family": "Verb",
+  "tags": ["gate", "plate", "hall", "ping-pong", "vintage", "pedal-style", "circuit-bent"],
+  "clap": [
+    "audio-effect",
+    "reverb",
+    "delay",
+    "stereo"
+  ],
+  "vst3": "Fx|Reverb"
+}
