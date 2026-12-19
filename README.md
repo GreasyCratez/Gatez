@@ -5,14 +5,13 @@ Delay and Gate, with four gate shapes (Gate, Nonlin, Reverse, Duck) on the deck.
 (a GreasyCratez recreation: our own code and our own face, no brand, logo or text of the original anywhere in the
 plugin). It adds hold / threshold / snap for the gate, pre-delay, stereo width, a lo cut and a BENT page of circuit bends.
 
-- uid `Gatz`, version 0.1.2, effect (stereo in / stereo out), BENT rev GC-68 (fuchsia board, a portcullis slamming down on
+- uid `Gatz`, version 0.2.0, effect (stereo in / stereo out), BENT rev GC-68 (fuchsia board, a portcullis slamming down on
   a snare drum in the copper).
 - Needs MPC OS 3.10.1 or later with External Plugin Support on (Preferences > Enhancements (Beta)). On the MPC Sample it
   runs as Knob FX (see below). Effects only: there is no MIDI in or out.
-- **Status: built and tested offline 2026-12-10; not installed on any MPC; not heard on hardware.** 0.1.1 is a skin-only
-  pass over 0.1.0 (the face, the deck's small print and the BENT mascot were redrawn; no parameter, Q-Link or sound
-  change): built and tested offline, not installed, not seen on the MPC screen.
-  0.1.2 (2026-12-13): the knobs follow a preset pick; built and checked offline 2026-12-14 (build_all clean, host_sim PASS, preset report PASS); no device test recorded for this version.
+- **Status (0.2.0, 2026-12-18): skin only, built and tested offline; tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-19** (`tested.json`).
+  0.2.0 draws the pedal as a 3D object on a
+  butcher-block desk; no parameter, Q-Link or sound change.
 
 ## Controls
 
@@ -117,6 +116,7 @@ drawn in code.
 
 ## Changes
 
+* **0.2.0** (2026-12-18): Skin only: the pedal is now a path-traced 3D model (gunmetal enamel, knurled cream knobs, moulded rubber pad with the Greasy.wtf mark) on a butcher-block desk, with the gate deck beside it. No parameter, Q-Link or sound change.
 * **0.1.3** (2026-12-14): Skin only: the pedal pad now carries the Greasy.wtf mark in place of the old crate icon and GREASYCRATEZ lettering. No parameter, Q-Link or sound change.
 * **0.1.2** (2026-12-13): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.1.1** (2026-12-10): Skin only: the face, the deck's small print and the BENT mascot redrawn. No parameter, Q-Link or sound change.

@@ -115,3 +115,21 @@ and BENT previews were opened after the last edit. Drawn by one agent; the centr
 (E.LEVEL / PRE EQ / TIME now 21 and 29 px apart, were 8); the mode legend lifted 7 px inside the panel's edges with
 12 px lettering; on BENT the cap's value moved beside it as "C9 470u", the delay RAM's designator moved clear of its
 outline (top right, U2), and "wobble the clock" moved clear of Y1. Rebuilt; framed PEDAL, BENT and compare.png reopened.
+
+## 3D face (0.2.0, 2026-12-18, skin only)
+
+The same face, made 3D by the route of Slicez 0.2.0 with the butcher-block desk and margins of Prismz 0.1.1 (handbook
+`pedal-3d-process.md`, `desk-and-margins.md`). The sections above still describe the layout and the spin; where they
+speak of the 2D paint, relief and pad drawing, the Blender plate has replaced it.
+
+- `tools/face_geom.py` positions, `face_paint.py` the flat print and the pad's height map, `render_pedal.py` the model
+  (enamel box, lower control housing, four knurled knobs with cream caps, lamp dome, moulded pad, jack, pivot screws,
+  thumbscrew). `tools/chassis/` holds the baked results; `build_all.py` never runs Blender.
+- To bake again: `python tools/face_paint.py`, `python tools/desk_wood.py --out build/desk`, then
+  `blender -b -P tools/render_pedal.py -- --desk` and `blender -b -P tools/render_pedal.py` (`--draft`, `--dry`,
+  `--cpu` to iterate or when the GPU is busy).
+- Film strips hold only the knobs' black lines, in the plate's perspective. The deck is the old one (same controls, same
+  Q-Link columns, `Q-Links.json` identical), laid on the desk with 26 px of wood round it.
+- Changed for the checks: deck value text 19 to 22 px; BENT's Chip keys have 48 px touch cells (same picture).
+- Differs from 0.1.3: the knobs sit 11 px lower so they do not hide their labels.
+- Checked offline only. Not installed, not seen on an MPC screen.
